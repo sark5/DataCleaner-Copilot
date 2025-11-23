@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pandas
+numpy
+python-dateutil
+email-validator
+fuzzywuzzy
+huggingface-hub
+langchain
+python-multipart
+ydata-profiling
+matplotlib
